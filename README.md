@@ -114,6 +114,43 @@ public class AviratPatil {
 
 ---
 
+### 💰 Crypto Trading Platform
+> Binance-inspired crypto trading backend with full security & payment integration
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=springsecurity&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat&logo=mysql&logoColor=white)
+
+**Features:**
+- ✅ JWT & OAuth2 Authentication
+- ✅ Email-based 2FA (Two Factor Authentication)
+- ✅ Wallet & Transaction Management
+- ✅ Order Processing System
+- ✅ Payments via Stripe & Razorpay
+- ✅ Withdrawal Management
+- ✅ Live Market Data via CoinGecko API
+
+---
+
+### 🔍 Codebase Visualizer
+> Full-stack tool that auto-generates architecture diagrams from Java Spring Boot projects
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
+![Mermaid.js](https://img.shields.io/badge/Mermaid.js-FF3670?style=flat&logo=mermaid&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+
+**Features:**
+- ✅ Upload any `.zip` Java project — no setup needed
+- ✅ Auto-parses source code structure intelligently
+- ✅ Generates architecture & system flow diagrams
+- ✅ Visualizes database schema automatically
+- ✅ Powered by Mermaid.js for clean, interactive diagrams
+
+---
+
 ## 📫 Connect With Me
 
 <div align="center">
