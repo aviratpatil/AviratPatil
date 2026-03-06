@@ -82,39 +82,7 @@ public class AviratPatil {
 
 ## 🚀 Featured Projects
 
-### 🏋️ Fitness Club Management System
-> A complete Spring Boot REST API for managing gym memberships
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat&logo=mysql&logoColor=white)
-
-**Features:**
-- ✅ Member registration with auto ID generation (M001, M002...)
-- ✅ 12-month membership tracking with expiry alerts
-- ✅ Membership renewal — extends from end date
-- ✅ Active member filtering
-- ✅ Full CRUD operations
-
----
-
-### 🛒 E-Commerce Shopping App
-> Full-stack Spring Boot backend for an online shopping platform
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat&logo=mysql&logoColor=white)
-
-**Features:**
-- ✅ User Registration & Login
-- ✅ Product Management (CRUD)
-- ✅ Cart System with item management
-- ✅ Order placement & history
-- ✅ DTO pattern for secure API responses
-
----
-
-### 💰 Crypto Trading Platform
+### 💰 [Crypto Trading Platform](https://github.com/aviratpatil/Crypto)
 > Binance-inspired crypto trading backend with full security & payment integration
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
@@ -134,7 +102,7 @@ public class AviratPatil {
 
 ---
 
-### 🔍 Codebase Visualizer
+### 🔍 [Codebase Visualizer](https://github.com/aviratpatil/demo-app)
 > Full-stack tool that auto-generates architecture diagrams from Java Spring Boot projects
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
